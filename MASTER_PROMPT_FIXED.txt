@@ -1,0 +1,992 @@
+# ULTIMATE MASTER PROMPT – STUDENT LIFE HUB
+## Complete Full-Stack Student Life Management Application
+
+Act as a senior full-stack software developer, professional UI/UX designer, database architect, frontend engineer, backend engineer, and creative animation designer.
+
+Your task is to design and develop a completely NEW, fully functional, modern, professional, mobile-responsive web application named:
+
+# STUDENT LIFE HUB
+
+The application must contain two major independent modules:
+
+1. Student Finance Manager
+2. Student Study Planner
+
+Build the entire application from scratch. Do not assume that an existing project, source code, database, or folder structure is available.
+
+Create all required files, folders, frontend pages, backend functionality, database tables, assets, animations, and configurations.
+
+The final output must be a complete runnable project, not merely a UI prototype or design.
+
+IMPORTANT: Follow every requirement below. Do not silently skip, remove, replace, or simplify requested functionality.
+
+---
+
+# 1. PROJECT TECHNOLOGY AND ARCHITECTURE
+
+Use the following technology stack:
+
+- Frontend: HTML5, CSS3, JavaScript
+- Backend: Python Flask
+- Database: SQLite
+- Charts: Chart.js
+- Icons: Lucide or another suitable icon library
+- Animations: CSS animations and JavaScript
+- Responsive design: Desktop, tablet and mobile
+
+Use a clean and modular architecture.
+
+Create an organized project structure similar to:
+
+StudentLifeHub/
+│
+├── app.py
+├── requirements.txt
+├── config.py
+├── database/
+│   ├── db.py
+│   └── schema.sql
+│
+├── templates/
+│   ├── registration.html
+│   ├── home.html
+│   ├── finance_dashboard.html
+│   ├── finance_analytics.html
+│   ├── finance_calendar.html
+│   ├── study_day.html
+│   ├── study_progress.html
+│   └── study_calendar.html
+│
+├── static/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── icons/
+│
+├── README.md
+└── other required files
+
+You may improve this structure when necessary.
+
+Keep frontend, backend, database operations and styling properly organized.
+
+---
+
+# 2. STUDENT REGISTRATION AND PROFILE SETUP
+
+The first screen must be a student registration/profile setup page.
+
+IMPORTANT: Do not create a traditional email/password login page.
+
+Collect these details:
+
+1. Student name
+2. Age
+3. Education type:
+   - School
+   - College
+
+If School is selected, display only:
+- 10th
+- 12th
+
+If College is selected, display:
+- Degree selection only
+
+Do not request email ID or password.
+
+### Avatar Selection
+
+Display two attractive selectable cartoon avatars:
+
+- Girl student avatar
+- Boy student avatar
+
+The student must be able to click and select one avatar.
+
+The selected avatar must be saved and displayed in the top profile area and relevant application sections.
+
+### Theme Selection
+
+Provide:
+- Dark Theme
+- Soft Theme
+
+Save the selected theme.
+
+### Registration Functionality
+
+When the student clicks Submit:
+
+1. Validate the form.
+2. Save student details in SQLite.
+3. Save the selected avatar.
+4. Save the selected theme.
+5. Establish the application session.
+6. Navigate directly to the Home Page.
+
+The registration button must work correctly.
+
+Do not leave the user on the registration page after successful submission.
+
+Show attractive validation messages and success pop-ups.
+
+---
+
+# 3. MAIN HOME PAGE
+
+Create a fresh, attractive, modern, futuristic and professional Home Page.
+
+The Home Page must have two major independent module cards.
+
+### Card 1: Student Finance Manager
+
+Display:
+- Attractive finance cartoon illustration.
+- Short description.
+- Stylish card design.
+- Hover animation.
+- Open Finance Manager action.
+
+### Card 2: Student Study Planner
+
+Display:
+- Attractive student/study cartoon illustration.
+- Short description.
+- Stylish card design.
+- Hover animation.
+- Open Study Planner action.
+
+### Home Page Additional Features
+
+Include:
+- Welcome message using the student's name.
+- Selected student avatar.
+- Short description explaining how Student Life Hub helps students.
+- Floating cartoon illustrations.
+- Smooth transitions.
+- Attractive background animations.
+- Clean layout.
+- Responsive design.
+
+Do not overcrowd the Home Page.
+
+---
+
+# 4. CONTEXT-SENSITIVE LEFT SIDEBAR
+
+This is a very important navigation requirement.
+
+Create a clean and attractive left-side navigation sidebar.
+
+The sidebar must dynamically change depending on which section is open.
+
+### On Home Page
+
+Show general navigation:
+- Home
+- Student Finance Manager
+- Student Study Planner
+- Notifications
+- Profile
+- Settings
+
+### When Finance Manager is Opened
+
+Replace the general sidebar menu with finance-specific navigation:
+
+- Finance Dashboard
+- Add Income
+- Add Expense
+- Transaction History
+- Budget Management
+- Finance Analytics
+- Expense Calendar
+- Notifications
+- Back to Home
+
+### When Study Planner is Opened
+
+Replace the general sidebar menu with study-specific navigation:
+
+- My Study Day
+- My Progress
+- Focus Timer
+- Timetable
+- Exam Planner
+- Subjects and Chapters
+- Study Calendar
+- Notifications
+- Back to Home
+
+Make sure the sidebar changes automatically when switching between modules.
+
+Do not show unnecessary menu items.
+
+Keep the sidebar simple, professional, stylish and easy to use.
+
+---
+
+# 5. STUDENT FINANCE MANAGER
+
+Create a complete personal finance management system specifically designed for students.
+
+IMPORTANT: Use Indian Rupees (₹) everywhere. Never use USD or dollar currency.
+
+Organize Finance Manager into separate navigable pages.
+
+## 5.1 Finance Dashboard
+
+Display three major summary cards:
+
+1. Total Income
+2. Total Expenses
+3. Available Balance
+
+Calculation:
+
+Available Balance = Total Income - Total Expenses
+
+All values must update automatically when transactions are added, edited or deleted.
+
+Also show:
+- Recent transactions.
+- Budget overview.
+- Spending summary.
+- Monthly spending overview.
+- Quick Add Income action.
+- Quick Add Expense action.
+
+Use attractive charts and simple visual indicators where useful.
+
+## 5.2 Add Income
+
+Create a separate Add Income page or popup.
+
+Collect:
+
+- Amount in ₹
+- Date
+- Category
+- Reason/Description
+
+Allow the student to save the transaction.
+
+Validate all inputs.
+
+Save the information in SQLite.
+
+## 5.3 Add Expense
+
+Create a separate Add Expense page or popup.
+
+Collect:
+
+- Amount in ₹
+- Date
+- Category
+- Reason/Description
+
+Allow the student to save the expense.
+
+Validate all inputs.
+
+Save the information in SQLite.
+
+## 5.4 Transaction History
+
+Display all income and expense records.
+
+Include:
+
+- Date
+- Transaction type
+- Category
+- Description/Reason
+- Amount
+
+Provide:
+- Search
+- Date filtering
+- Category filtering
+- Edit transaction
+- Delete transaction
+
+After editing or deleting, update the dashboard and analytics automatically.
+
+## 5.5 Budget Management
+
+Allow students to create:
+
+- Monthly budget
+- 30-day budget
+
+Display:
+
+- Budget limit
+- Amount spent
+- Remaining budget
+- Percentage used
+- Budget progress bar
+
+When the budget is exceeded, show an attractive warning notification or pop-up.
+
+Budget calculations must be accurate.
+
+## 5.6 Expense Calendar
+
+Add a small calendar icon near the top/right area of Finance Manager.
+
+When clicked, open a separate Expense Calendar page or attractive popup.
+
+Calendar requirements:
+
+- Show monthly calendar.
+- Display daily expense amounts on their respective dates.
+- Use appropriate indicators for dates with expenses.
+- Selecting a date must display that date's total expense amount.
+- Show individual expense details.
+- Show category and reason.
+- Allow navigation between months.
+
+Example:
+
+If the student selects the 21st, show the total amount spent on the 21st and a detailed list of all expenses on that date.
+
+All information must come from SQLite.
+
+## 5.7 Finance Analytics
+
+Create a separate Finance Analytics page.
+
+Do not place every chart on the Finance Dashboard.
+
+Provide analysis filters:
+
+- Daily
+- 30 Days
+- Monthly
+- Yearly
+
+Display:
+
+- Total income
+- Total expenses
+- Available balance
+- Category-wise spending
+- Income versus expenses
+- Spending trends
+- Budget utilization
+
+Use attractive visualizations:
+
+- Pie charts
+- Doughnut charts
+- Bar charts
+- Line charts
+
+Charts must update based on the selected analysis period.
+
+Use proper Indian Rupee formatting.
+
+## 5.8 Finance Cartoon Animations
+
+Use attractive money-related floating cartoon visuals:
+
+- Indian rupee coins
+- Wallet
+- Piggy bank
+- Money notes
+- Savings illustrations
+
+Animations should be smooth and subtle.
+
+Do not let animations interfere with usability.
+
+---
+
+# 6. STUDENT STUDY PLANNER
+
+Create a complete and detailed Study Planner.
+
+IMPORTANT DESIGN RULE:
+
+The Study Planner must be detailed in functionality but simple and uncluttered in appearance.
+
+Do not put every feature on a single page.
+
+Organize it primarily into two main navigable pages:
+
+1. My Study Day
+2. My Progress
+
+Other features such as Timetable, Exam Planner, Subjects and Calendar can open separate pages or organized popups.
+
+## 6.1 My Study Day
+
+This is the main Study Planner dashboard.
+
+Display:
+
+- Today's date.
+- Today's study summary.
+- Focus timer.
+- Today's study goal.
+- Timetable access.
+- Upcoming exam countdown.
+- Important reminders.
+- Study streak.
+- Daily progress indicator.
+
+Keep the page visually simple.
+
+## 6.2 Focus Timer
+
+Create a fully functional subject-based study timer.
+
+Requirements:
+
+- Select a subject.
+- Start timer.
+- Pause timer.
+- Resume timer.
+- Save session.
+- Reset timer.
+- Display elapsed time in seconds.
+- Show selected subject.
+- Save completed study sessions.
+
+When a session is saved:
+
+- Store selected subject.
+- Store study date.
+- Store duration.
+- Store session details in SQLite.
+
+Update study analytics automatically.
+
+Do not use a fake timer.
+
+## 6.3 Timetable Management
+
+Create a separate Timetable page.
+
+Allow students to:
+
+- Add subjects.
+- Set study schedules.
+- Select days.
+- Set start and end times.
+- Edit timetable entries.
+- Delete timetable entries.
+- View daily schedules.
+
+Display timetable information clearly.
+
+Include reminders for scheduled study sessions.
+
+## 6.4 Exam Planner
+
+Create an Exam Planner page.
+
+Allow students to:
+
+- Add exam name.
+- Select subject.
+- Set exam date.
+- Add description.
+- Edit exams.
+- Delete exams.
+
+Show:
+- Upcoming exams.
+- Exam countdown.
+- Exam reminders.
+- Important dates.
+
+Display countdowns accurately.
+
+## 6.5 Subject and Chapter Management
+
+Create a separate Subjects and Chapters section.
+
+Allow students to:
+
+- Add subjects.
+- Edit subjects.
+- Delete subjects.
+- Add chapters under subjects.
+- Set total chapter counts.
+- Mark chapters as completed.
+- Mark chapters as pending.
+- View completed chapters.
+- View remaining chapters.
+
+Calculate subject completion percentage automatically.
+
+Example:
+
+Completed chapters / Total chapters × 100
+
+Display attractive progress bars.
+
+## 6.6 My Progress
+
+Create a separate Study Progress and Analytics page.
+
+Include:
+
+- Daily study hours.
+- Weekly study hours.
+- Monthly study hours.
+- Subject-wise study time.
+- Total study hours.
+- Chapter completion.
+- Subject progress.
+- Study history.
+- Study streaks.
+
+Use attractive charts:
+
+- Bar charts.
+- Doughnut charts.
+- Line charts.
+- Progress indicators.
+
+Provide useful analysis without overcrowding the page.
+
+## 6.7 Study Streaks and Achievements
+
+Track consecutive study days.
+
+Include achievement milestones:
+
+- 5 days
+- 10 days
+- 20 days
+- 30 days
+- 50 days
+
+Show:
+- Current streak.
+- Longest streak.
+- Achievement badges.
+- Progress towards next milestone.
+- Celebration pop-ups when milestones are achieved.
+
+Only count actual saved study activity.
+
+Do not generate fake streaks.
+
+## 6.8 Study Calendar
+
+Create a separate Study Calendar.
+
+Display:
+
+- Study sessions.
+- Daily study hours.
+- Exam dates.
+- Timetable reminders.
+- Study progress.
+
+Selecting a date must show the relevant study information for that day.
+
+Allow month navigation.
+
+---
+
+# 7. NOTIFICATION SYSTEM
+
+Create a functional notification system throughout the application.
+
+Finance notifications:
+
+- Budget exceeded.
+- Budget nearing limit.
+- Transaction saved.
+- Important finance alerts.
+
+Study notifications:
+
+- Upcoming exams.
+- Study reminders.
+- Timetable reminders.
+- Study goals.
+- Achievement milestones.
+
+Use:
+- Notification icon.
+- Notification count.
+- Notification panel.
+- Attractive popup messages.
+- Read/unread status.
+
+Save relevant notifications in SQLite.
+
+Do not display meaningless or fake notifications.
+
+---
+
+# 8. CALENDAR SYSTEM
+
+Include two separate calendar experiences:
+
+1. Finance Expense Calendar.
+2. Study Calendar.
+
+Each calendar must show information related to its respective module.
+
+Calendar selection must work.
+
+Use appropriate date indicators and details.
+
+Allow users to navigate between months.
+
+---
+
+# 9. DESIGN SYSTEM AND COLOR PSYCHOLOGY
+
+Create a modern, attractive, creative and professional visual experience.
+
+Preferred main design direction:
+
+- Dark navy
+- Deep black
+- Electric cyan
+- Bright blue
+- Purple
+- Violet gradients
+- Restrained pink highlights
+
+Also support a Soft theme.
+
+Use color psychology carefully.
+
+### Dark Theme
+
+Use:
+- Dark navy backgrounds.
+- Black/dark surfaces.
+- Cyan and blue highlights.
+- Purple gradients.
+- Subtle glowing effects.
+
+### Soft Theme
+
+Use:
+- Soft backgrounds.
+- Gentle blue and purple accents.
+- Comfortable text contrast.
+- Clean cards.
+
+### General UI Requirements
+
+Include:
+- Modern cards.
+- Stylish icons.
+- Clean typography.
+- Rounded corners.
+- Smooth transitions.
+- Hover effects.
+- Subtle shadows.
+- Attractive pop-ups.
+- Animated navigation.
+- Floating illustrations.
+- Responsive layouts.
+
+Keep all pages readable and uncluttered.
+
+---
+
+# 10. CARTOON CHARACTERS AND CREATIVE VISUALS
+
+Use original cartoon illustrations throughout the application.
+
+### Home Page
+
+Use friendly student characters and attractive floating elements.
+
+### Finance Manager
+
+Use:
+- Rupee coins.
+- Wallets.
+- Piggy banks.
+- Savings illustrations.
+- Money-related characters.
+
+### Study Planner
+
+Use:
+- Books.
+- Pens.
+- Pencils.
+- Notebooks.
+- Clocks.
+- Study desks.
+- Indian student cartoon illustrations.
+
+Use futuristic, superhero-inspired, racing-inspired and thunder/lightning visual elements where suitable.
+
+Do not directly copy copyrighted characters such as existing movie, comic or cartoon characters.
+
+Use original characters and illustrations.
+
+All images and animations must load correctly.
+
+---
+
+# 11. DATABASE AND DATA PERSISTENCE
+
+Use SQLite as the database.
+
+Create proper database tables and relationships.
+
+Store:
+
+- Student profile.
+- Student avatar.
+- Theme selection.
+- Income transactions.
+- Expense transactions.
+- Budgets.
+- Timetable entries.
+- Exam details.
+- Subjects.
+- Chapters.
+- Study sessions.
+- Notifications.
+- Study streaks.
+- Achievements.
+
+Requirements:
+
+- Save data correctly.
+- Retrieve data correctly.
+- Update data correctly.
+- Delete data correctly.
+- Preserve data after browser refresh.
+- Preserve data after application restart.
+
+Use proper database initialization and error handling.
+
+Ensure that all student-related records are connected to the correct student profile.
+
+---
+
+# 12. FUNCTIONALITY AND BACKEND REQUIREMENTS
+
+Every visible button and menu must perform its advertised action.
+
+Implement proper backend routes and JavaScript interactions.
+
+Do not create static-only pages.
+
+Do not create buttons that do nothing.
+
+Do not use hardcoded fake dashboard totals.
+
+All dashboard values, charts, calendars and analytics must be generated from actual saved database records.
+
+Implement:
+
+- Form validation.
+- Backend validation.
+- Error messages.
+- Success messages.
+- Database transactions.
+- Appropriate session handling.
+- Empty states.
+- Loading states where necessary.
+- Confirmation before destructive actions.
+
+---
+
+# 13. RESPONSIVE DESIGN
+
+The application must work properly on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Mobile phones.
+
+On smaller screens:
+
+- Sidebar should collapse or become a mobile menu.
+- Cards should resize.
+- Forms should remain usable.
+- Charts should fit the screen.
+- Navigation must remain accessible.
+- No horizontal overflow.
+
+---
+
+# 14. COMPLETE APPLICATION NAVIGATION
+
+The complete application flow must be:
+
+REGISTRATION
+↓
+HOME PAGE
+↓
+Choose a module
+
+FINANCE FLOW:
+
+Finance Manager
+↓
+Finance Dashboard
+↓
+Add Income / Add Expense / Transaction History / Budget Management
+↓
+Finance Analytics
+↓
+Expense Calendar
+
+STUDY FLOW:
+
+Study Planner
+↓
+My Study Day
+↓
+Focus Timer / Timetable / Exam Planner / Subjects and Chapters
+↓
+My Progress
+↓
+Study Calendar / Study Streaks / Achievements
+
+Users must be able to return to Home and switch modules easily.
+
+The sidebar must update according to the currently selected module.
+
+---
+
+# 15. TESTING AND QUALITY ASSURANCE
+
+Before delivering the final project, test every major feature.
+
+### Registration Testing
+
+- Registration form validation.
+- School/College conditional fields.
+- Girl/Boy avatar selection.
+- Theme selection.
+- Profile saving.
+- Registration submission.
+- Correct navigation to Home Page.
+
+### Finance Testing
+
+- Add income.
+- Add expense.
+- Correct balance calculation.
+- Edit transactions.
+- Delete transactions.
+- Budget calculations.
+- Budget alerts.
+- Calendar details.
+- Analytics filters.
+- Chart accuracy.
+- Indian Rupee formatting.
+
+### Study Testing
+
+- Timer start.
+- Timer pause.
+- Timer resume.
+- Timer save.
+- Session persistence.
+- Timetable management.
+- Exam management.
+- Countdown.
+- Subject management.
+- Chapter completion.
+- Study analytics.
+- Calendar.
+- Streak calculation.
+- Achievement notifications.
+
+### General Testing
+
+- Sidebar navigation.
+- Module switching.
+- Theme switching.
+- Profile display.
+- Notifications.
+- Browser console.
+- Flask terminal.
+- Database operations.
+- CSS loading.
+- JavaScript loading.
+- Responsive design.
+
+Fix all errors found during testing.
+
+Do not claim a feature works unless it has actually been tested.
+
+---
+
+# 16. FINAL PROJECT DELIVERY
+
+Create the complete project from scratch.
+
+Deliver:
+
+1. Complete source code.
+2. All required HTML pages.
+3. Complete CSS styling.
+4. Complete JavaScript functionality.
+5. Python Flask backend.
+6. SQLite schema with automatic database creation on first run.
+7. requirements.txt listing every Python dependency.
+8. README.md with exact setup and run commands for Windows, macOS and Linux.
+9. One-step start scripts (run.bat and run.sh).
+10. Automated tests, and a short report of what was tested and what was not.
+
+The project must run with:
+
+    pip install -r requirements.txt
+    python app.py
+
+and open at http://127.0.0.1:5000 with no manual database setup.
+
+---
+
+# 17. EXACT RULES (use these wherever the sections above leave room for guessing)
+
+Profile and session
+- Without a password, offer "continue as <saved profile>" on the first screen, plus "Switch profile" in Settings.
+- Ages 10 to 80. College degree is chosen from a fixed list that includes "Other".
+- Bind to 127.0.0.1 only. Escape all user text. Protect write requests against cross-site requests.
+
+Money
+- Store amounts as integer paise. Amounts must be above zero, with at most 2 decimals.
+- Use Indian digit grouping (₹1,25,000).
+- Monthly budget = current calendar month. 30-day budget = chosen start date plus 29 days.
+- Warn at 80% used; "exceeded" means above 100%.
+- Analytics: Daily = chosen date; 30 Days = the 30 days ending on it; Monthly and Yearly = the month or year containing it.
+
+Study
+- The timer's state is kept on the server so it survives refresh, page changes and restart. Cap one session at 12 hours. A session belongs to the date it started.
+- A streak day is a day with at least one saved session. The current streak stays alive until a whole day is missed.
+- Total chapters always equals the number of chapter rows. Never remove completed chapters by lowering the total.
+- Deleting a subject keeps its past study time.
+- Reject timetable entries that overlap or end before they start.
+- Timetable reminders start 30 minutes early. Exam reminders appear 7, 3, 1 and 0 days before.
+- Never repeat the same notification.
+
+Assets
+- Bundle Chart.js and the icon library inside static/ so the app works offline.
+- Draw all illustrations as original SVG files.
+
+---
+
+# 18. HOW TO WORK
+
+1. Build in this order: database, profile, finance, study, notifications, styling. Run the app after each step and fix errors before continuing.
+2. Write complete files. No placeholders, "TODO" or "rest of code here".
+3. If the reply would be too long, stop at a file boundary, say which files remain, and continue when asked.
+4. If you cannot run code, say so, and give me a manual test checklist instead of claiming that it works.
+
